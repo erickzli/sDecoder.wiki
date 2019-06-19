@@ -1,5 +1,5 @@
 Welcome to sParser Wiki
 
-[[FAQ]]
+[[FAQ]]<br>
 [[Symbols]]
 
