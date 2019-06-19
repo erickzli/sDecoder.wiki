@@ -14,7 +14,7 @@ First you need to load the entire symbol style file into `char *`, then provide 
 
 Then the function will return a string in JSON format (jstring), reflecting the features in the style file. For example, if the style is "simple fill pattern", then you can find `fillPattern: simple` in the output jstring.
 
-## Any known scenarios that this tool cannot handle
+## Are there any known scenarios that this tool cannot handle
 Yes. Due to the encoding method of the ArcGIS style file, some features are not supported so far. Including but not limited to:
 1. RGB/HSV Color Space (partially supported)
   - When parsing color spaces encoded in RGB or HSV, only three fields each defined by double types can be gotten, while
