@@ -1,5 +1,5 @@
 # Symbols
-Symbols are supported by ArcGIS to describe a symbol in maps. Currently, there are three major types of symbols: Fill, line, and marker. sParser can parse all of the symbols without explicit arguments.
+Symbols are supported by ArcGIS to describe a symbol in maps. Currently, there are three major types of symbols: Fill, line, and marker. sDecoder can decode all of the symbols without explicit arguments.
 You can find the type of symbol from the returned `jstring` at `fillType` tag.
 
 ## Fill Symbols
