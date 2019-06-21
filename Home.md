@@ -1,4 +1,4 @@
-Welcome to sParser Wiki
+Welcome to sDecoder Wiki
 
 [[FAQ]]<br>
 [[Symbols]]
