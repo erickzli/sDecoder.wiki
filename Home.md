@@ -1,6 +1,6 @@
 Welcome to sDecoder Wiki
 
 [[FAQ]]<br>
-[[Symbols]]
+[[Symbols]]<br>
 [[Functions]]
 
