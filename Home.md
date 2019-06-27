@@ -2,5 +2,5 @@ Welcome to sDecoder Wiki
 
 [[FAQ]]<br>
 [[Symbols]]<br>
-[[Functions]]
+[[Functions]] (Simplified Chinese Only Currently)
 
